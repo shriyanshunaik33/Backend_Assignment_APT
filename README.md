@@ -232,7 +232,11 @@ For this assignment, I mainly focused on building a clean realtime event-driven 
 
 ## Built With
 Express.js
+
 PostgreSQL
+
 Socket.IO
+
 dotenv
+
 nodemon
